@@ -371,7 +371,7 @@ a:focus-visible, button:focus-visible{outline:2px solid var(--gold); outline-off
 }
 .links{
   display:grid;
-  grid-template-columns:repeat(4, minmax(0, 1fr));
+  grid-template-columns:repeat(3, minmax(0, 1fr));
   gap:7px;
   margin-top:20px;
 }
@@ -613,15 +613,21 @@ section{scroll-margin-top:106px; padding-top:30px}
   color:var(--gold);
 }
 .ord li.ord-sermon{flex-wrap:wrap}
-.ord-verse{
-  flex:1 1 100%;
-  min-width:0;
-  margin-top:7px;
-  padding-top:8px;
-  border-top:1px dotted var(--line-soft);
+.ord .r .ord-who{display:block}
+.ord .r .ord-title{
+  display:block;
+  margin-top:1px;
+  font-family:var(--display);
+  font-weight:700;
+  font-size:.9rem;
+  line-height:1.5;
+  letter-spacing:.005em;
+  color:var(--navy);
 }
-.ord-verse .passage-h{font-size:1.06em; font-weight:700; letter-spacing:.015em}
-.ord-verse .passage-h + .verse{margin-top:7px}
+/* 말씀 본문 카드 */
+.verse-card .passage-h{font-size:1.06em; font-weight:700; letter-spacing:.015em}
+.verse-card .passage-h + .verse{margin-top:7px}
+.verse-card .verse + .passage-h{margin-top:16px}
 
 /* ── 말씀 ──────────────────────────────────── */
 .passage-h{
@@ -1606,10 +1612,7 @@ footer::before{
   .toast, .topbar{display:none !important}
 }
 
-/* 설교 행 안으로 들어온 본문 말씀 때문에 예배순서는 1단으로 흐르게 한다 */
 @media print{
-  .ord{display:block !important}
-  .ord li:nth-child(6){border-top:1px dashed var(--line-soft)}
   .dept-wrap + .sermon{margin-top:3mm}
 }
 </style>
@@ -1663,17 +1666,12 @@ footer::before{
         </svg>
         <h1 class="cover-title">라이드처치 주일예배</h1>
         <div class="cover-lat">RIDE CHURCH · SUNDAY WORSHIP</div>
-        <p class="cover-quote">“모든 것이 주님의 은혜입니다.”</p>
         <div class="cover-rule" aria-hidden="true"></div>
         <div class="vision">
           <span class="vision-k">2024–2026 비전</span>
           <p class="vision-t">다양한 세대가 먼저 회복되어,<br>다음세대를 돕는 우리 교회</p>
         </div>
         <div class="links">
-          <a class="link" href="tel:01087301081">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.8h2.9l1.4 3.7-1.9 1.4a11.5 11.5 0 0 0 5.7 5.7l1.4-1.9 3.7 1.4v2.9a1.9 1.9 0 0 1-2.1 1.9A16.8 16.8 0 0 1 5.1 5.9 1.9 1.9 0 0 1 7 3.8z"/></svg>
-            교회 전화
-          </a>
           <a class="link" href="https://kko.to/g6J9msttRC">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.2s6.6-5.8 6.6-11.2a6.6 6.6 0 1 0-13.2 0c0 5.4 6.6 11.2 6.6 11.2z"/><circle cx="12" cy="10" r="2.4"/></svg>
             오시는 길
@@ -1745,17 +1743,7 @@ footer::before{
         <ol class="ord">
           <li><span class="l">사도신경</span><span class="d" aria-hidden="true"></span><span class="r">다 같이</span></li>
           <li><span class="l">경배와 찬양</span><span class="d" aria-hidden="true"></span><span class="r"><span class="song">주의 은혜라</span><br><span class="song">주 안에서 기뻐해</span><br><span class="song">선하신 목자</span><br><span class="song">은혜 아니면</span></span></li>
-          <li class="ord-sermon"><span class="l">설교</span><span class="d" aria-hidden="true"></span><span class="r">오승현 담임목사</span>
-            <div class="ord-verse">
-            <h3 class="passage-h">이사야 9장 6~7절</h3>
-            <p class="verse"><span class="vn" aria-hidden="true">6</span>이는 한 아기가 우리에게 났고 한 아들을 우리에게 주신 바 되었는데 그의 어깨에는 정사를 메었고 그의 이름은 기묘자라, 모사라, 전능하신 하나님이라, 영존하시는 아버지라, 평강의 왕이라 할 것임이라</p>
-            <p class="verse"><span class="vn" aria-hidden="true">7</span>그 정사와 평강의 더함이 무궁하며 또 다윗의 왕좌와 그의 나라에 군림하여 그 나라를 굳게 세우고 지금 이후로 영원히 정의와 공의로 그것을 보존하실 것이라 만군의 여호와의 열심이 이를 이루시리라</p>
-            <h3 class="passage-h">이사야 37장 30~32절</h3>
-            <p class="verse"><span class="vn" aria-hidden="true">30</span>왕이여 이것이 왕에게 징조가 되리니 올해는 스스로 난 것을 먹을 것이요 둘째 해에는 또 거기에서 난 것을 먹을 것이요 셋째 해에는 심고 거두며 포도나무를 심고 그 열매를 먹을 것이니이다</p>
-            <p class="verse"><span class="vn" aria-hidden="true">31</span>유다 족속 중에 피하여 남은 자는 다시 아래로 뿌리를 박고 위로 열매를 맺으리니</p>
-            <p class="verse"><span class="vn" aria-hidden="true">32</span>이는 남은 자가 예루살렘에서 나오며 피하는 자가 시온 산에서 나올 것임이라 만군의 여호와의 열심이 이를 이루시리이다</p>
-            </div>
-          </li>
+          <li class="ord-sermon"><span class="l">설교</span><span class="d" aria-hidden="true"></span><span class="r"><span class="ord-who">오승현 담임목사</span><span class="ord-title">“나의 열심으로 26년도를 살아 왔나요”</span></span></li>
           <li><span class="l">기도</span><span class="d" aria-hidden="true"></span><span class="r"><span class="song">은혜로다</span><br><span class="song">주님 큰 영광 받으소서</span><br><span class="song">선포하라</span></span></li>
           <li><span class="l">봉헌</span><span class="d" aria-hidden="true"></span><span class="r">다 같이</span></li>
           <li><span class="l">교회소식</span><span class="d" aria-hidden="true"></span><span class="r">사회자</span></li>
@@ -1763,6 +1751,17 @@ footer::before{
           <li><span class="l">찬송</span><span class="d" aria-hidden="true"></span><span class="r">예수 십자가에 흘린 피로써 (찬 259장)</span></li>
           <li><span class="l">축도</span><span class="d" aria-hidden="true"></span><span class="r">설교자</span></li>
         </ol>
+      </div>
+
+      <div class="card verse-card">
+        <h3 class="card-title">오늘의 말씀</h3>
+        <h3 class="passage-h">이사야 9장 6~7절</h3>
+        <p class="verse"><span class="vn" aria-hidden="true">6</span>이는 한 아기가 우리에게 났고 한 아들을 우리에게 주신 바 되었는데 그의 어깨에는 정사를 메었고 그의 이름은 기묘자라, 모사라, 전능하신 하나님이라, 영존하시는 아버지라, 평강의 왕이라 할 것임이라</p>
+        <p class="verse"><span class="vn" aria-hidden="true">7</span>그 정사와 평강의 더함이 무궁하며 또 다윗의 왕좌와 그의 나라에 군림하여 그 나라를 굳게 세우고 지금 이후로 영원히 정의와 공의로 그것을 보존하실 것이라 만군의 여호와의 열심이 이를 이루시리라</p>
+        <h3 class="passage-h">이사야 37장 30~32절</h3>
+        <p class="verse"><span class="vn" aria-hidden="true">30</span>왕이여 이것이 왕에게 징조가 되리니 올해는 스스로 난 것을 먹을 것이요 둘째 해에는 또 거기에서 난 것을 먹을 것이요 셋째 해에는 심고 거두며 포도나무를 심고 그 열매를 먹을 것이니이다</p>
+        <p class="verse"><span class="vn" aria-hidden="true">31</span>유다 족속 중에 피하여 남은 자는 다시 아래로 뿌리를 박고 위로 열매를 맺으리니</p>
+        <p class="verse"><span class="vn" aria-hidden="true">32</span>이는 남은 자가 예루살렘에서 나오며 피하는 자가 시온 산에서 나올 것임이라 만군의 여호와의 열심이 이를 이루시리이다</p>
       </div>
     </section>
 
@@ -2054,7 +2053,6 @@ footer::before{
       <div class="card">
         <h3 class="card-title">교회 오시는 길</h3>
         <p class="addr">서울 마포구 백범로1길 8-15<span class="addr-sub">(노고산동 31-74) 지하 1층, 4층</span></p>
-        <p class="tel-line"><a href="tel:01087301081">TEL. 010-8730-1081</a></p>
         <p class="since">창립 2021.02.20(토) · 개척 2019.10.06(주일)</p>
         <ul class="go-list">
           <li><a class="go-link" href="https://kko.to/g6J9msttRC"><span>카카오맵으로 길 찾기</span><span class="go-arrow" aria-hidden="true">→</span></a></li>
