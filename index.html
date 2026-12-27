@@ -613,10 +613,17 @@ section{scroll-margin-top:106px; padding-top:30px}
   color:var(--gold);
 }
 .ord li.ord-sermon{flex-wrap:wrap}
-.ord .r .ord-who{display:block}
-.ord .r .ord-title{
+.ord-sermon-body{
+  flex:1 1 100%;
+  min-width:0;
+  margin-top:5px;
+  padding-top:6px;
+  border-top:1px dotted var(--line-soft);
+  text-align:center;
+}
+.ord-sermon-body .ord-title{
   display:block;
-  margin-top:1px;
+  text-align:center;
   font-family:var(--display);
   font-weight:700;
   font-size:.9rem;
@@ -624,8 +631,9 @@ section{scroll-margin-top:106px; padding-top:30px}
   letter-spacing:.005em;
   color:var(--navy);
 }
-.ord .r .ord-ref{
+.ord-sermon-body .ord-ref{
   display:block;
+  text-align:center;
   margin-top:1px;
   font-size:.8rem;
   line-height:1.5;
@@ -1744,7 +1752,12 @@ footer::before{
         <ol class="ord">
           <li><span class="l">사도신경</span><span class="d" aria-hidden="true"></span><span class="r">다 같이</span></li>
           <li><span class="l">경배와 찬양</span><span class="d" aria-hidden="true"></span><span class="r"><span class="song">주의 은혜라</span><br><span class="song">주 안에서 기뻐해</span><br><span class="song">선하신 목자</span><br><span class="song">은혜 아니면</span></span></li>
-          <li class="ord-sermon"><span class="l">설교</span><span class="d" aria-hidden="true"></span><span class="r"><span class="ord-who">오승현 담임목사</span><span class="ord-title">“나의 열심으로 26년도를 살아 왔나요”</span><span class="ord-ref">(사 9:6~7, 사 37:30~32)</span></span></li>
+          <li class="ord-sermon"><span class="l">설교</span><span class="d" aria-hidden="true"></span><span class="r">오승현 담임목사</span>
+            <div class="ord-sermon-body">
+              <span class="ord-title">“나의 열심으로 26년도를 살아 왔나요”</span>
+              <span class="ord-ref">(사 9:6~7, 사 37:30~32)</span>
+            </div>
+          </li>
           <li><span class="l">기도</span><span class="d" aria-hidden="true"></span><span class="r"><span class="song">은혜로다</span><br><span class="song">주님 큰 영광 받으소서</span><br><span class="song">선포하라</span></span></li>
           <li><span class="l">봉헌</span><span class="d" aria-hidden="true"></span><span class="r">다 같이</span></li>
           <li><span class="l">교회소식</span><span class="d" aria-hidden="true"></span><span class="r">사회자</span></li>
