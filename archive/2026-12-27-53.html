@@ -12,7 +12,7 @@
 <meta property="og:title" content="라이드처치 주보 · 제53호 (2026. 12. 27.)">
 <meta property="og:description" content="나의 열심으로 26년도를 살아 왔나요 · 사 9:6~7, 37:30~32 | 예배순서 · 교회소식 · 일정·기도 · 안내">
 <meta property="og:url" content="https://rejoicewons.github.io/Ridechurch/archive/2026-12-27-53.html">
-<meta property="og:image" content="https://rejoicewons.github.io/Ridechurch/og-cover.jpg">
+<meta property="og:image" content="https://rejoicewons.github.io/Ridechurch/archive/og-cover-53.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -1245,6 +1245,27 @@ section{scroll-margin-top:106px; padding-top:30px}
   color:var(--ok-fg);
 }
 
+/* ── 지난 주보(아카이브) 상단 최신호 안내 ── */
+.backbar{margin:12px 0 0}
+.backlink{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-height:44px;
+  padding:8px 12px;
+  border:1px solid var(--line-strong);
+  border-radius:3px;
+  background:var(--card);
+  text-decoration:none;
+  font-family:var(--display);
+  font-weight:600;
+  font-size:.82rem;
+  letter-spacing:.01em;
+  color:var(--gold-ink);
+}
+.backlink:active{color:var(--navy)}
+
 /* ── 안내 ──────────────────────────────────── */
 .verse-banner{
   margin:0 0 11px;
@@ -1706,6 +1727,10 @@ footer::before{
 
 <div class="wrap">
 
+  <nav class="backbar no-print" aria-label="최신 주보로 이동">
+    <a class="backlink" href="https://rejoicewons.github.io/Ridechurch/"><span aria-hidden="true">←</span><span>최신 주보(제54호 · 송구영신예배)로 돌아가기</span></a>
+  </nav>
+
   <!-- 표지 -->
   <section class="hero" aria-label="표지">
     <div class="cover">
@@ -2117,9 +2142,9 @@ footer::before{
       </div>
 
       <div class="card archive-card no-print">
-        <h3 class="card-title">지난 주보 보기</h3>
+        <h3 class="card-title">최신 주보 보기</h3>
         <ul class="archive-list">
-          <li><a class="archive-link" href="https://rejoicewons.github.io/Ridechurch/archive/2026-12-27-53.html"><span class="a-issue">제53호</span><span class="a-date">2026년 12월 27일</span><span class="go-arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="archive-link" href="https://rejoicewons.github.io/Ridechurch/"><span class="a-issue">제54호</span><span class="a-date">2026년 12월 31일 송구영신예배 주보</span><span class="go-arrow" aria-hidden="true">→</span></a></li>
         </ul>
       </div>
 
