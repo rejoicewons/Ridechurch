@@ -10,7 +10,7 @@
 <meta name="description" content="2026년 12월 31일(목) · 제54호 라이드처치 송구영신예배 모바일 주보">
 <meta property="og:type" content="website">
 <meta property="og:title" content="라이드처치 주보 · 제54호 (2026. 12. 31.)">
-<meta property="og:description" content="Thanks 2026 Welcome 2027 · 2026 &amp; 2027 송구영신예배 | 예배순서 · 교회소식 · 일정·기도 · 안내">
+<meta property="og:description" content="Thanks 2026 Welcome 2027 · 2026 &amp; 2027 송구영신예배 | 예배순서 · 일정·기도 · 안내">
 <meta property="og:url" content="https://rejoicewons.github.io/Ridechurch/">
 <meta property="og:image" content="https://rejoicewons.github.io/Ridechurch/og-cover.jpg">
 <meta property="og:image:width" content="1200">
@@ -762,37 +762,6 @@ section{scroll-margin-top:106px; padding-top:30px}
 .dept-ref{margin:3px 0 0; font-size:.78rem; color:var(--gold-ink); letter-spacing:.03em}
 .dept-who{margin:2px 0 0; font-size:.8rem; color:var(--ink-soft)}
 
-/* ── 교회소식 ───────────────────────────────── */
-.news-list{list-style:none; margin:0; padding:0; counter-reset:news}
-.news{
-  counter-increment:news;
-  padding:13px 0 12px;
-  border-top:1px solid var(--line);
-}
-.news:first-child{border-top:none; padding-top:1px}
-.news:last-child{padding-bottom:0}
-.news-head{display:flex; align-items:baseline; flex-wrap:wrap; gap:3px 8px}
-.news .no{
-  flex:0 0 auto;
-  min-width:1.05em;
-  font-family:var(--display);
-  font-weight:600;
-  font-size:.84rem;
-  color:var(--gold-ink);
-  font-variant-numeric:tabular-nums;
-}
-.news .no::before{content:counter(news)}
-.news-title{
-  flex:1 1 auto;
-  min-width:0;
-  margin:0;
-  font-family:var(--display);
-  font-weight:600;
-  font-size:1.01rem;
-  line-height:1.55;
-  letter-spacing:.01em;
-  color:var(--ink);
-}
 .badge{
   flex:0 0 auto;
   margin-left:auto;
@@ -807,9 +776,6 @@ section{scroll-margin-top:106px; padding-top:30px}
   color:var(--gold-ink);
   white-space:nowrap;
 }
-.news-body{margin-top:5px; padding-left:calc(1.08em + 8px)}
-.news-body p{margin:0; font-size:.86rem; line-height:1.8; color:var(--ink-soft)}
-.news-body p + p, .news-body p + ul, .news-body ul + p{margin-top:3px}
 .rule-k{
   font-size:.76rem !important;
   font-weight:600;
@@ -996,7 +962,7 @@ section{scroll-margin-top:106px; padding-top:30px}
   line-height:1.8;
   color:var(--ink-soft);
 }
-/* Ⅲ 일정·기도 — 기도 카드 묶음 (동일 스타일 5개 박스) */
+/* Ⅱ 일정·기도 — 기도 카드 묶음 (동일 스타일 5개 박스) */
 .pray-stack{display:grid; gap:11px}
 .card + .pray-stack, .pray-stack + .feature{margin-top:11px}
 .pray-card{
@@ -1642,7 +1608,7 @@ footer::before{
   main{display:block}
   section{padding-top:6mm; scroll-margin-top:0}
   .sec-head{margin-bottom:3mm; break-after:avoid; page-break-after:avoid}
-  h2, h3, h4, .card-title, .passage-h, .k-label, .f-sub, .dept-title, .news-title,
+  h2, h3, h4, .card-title, .passage-h, .k-label, .f-sub, .dept-title,
   .prep, .f-kicker, .f-title, .f-motto, .fold-btn, .dept-head, .month-h{
     break-after:avoid; page-break-after:avoid;
   }
@@ -1657,7 +1623,7 @@ footer::before{
   .sermon{padding:5mm 5.5mm 4.5mm}
   .sermon .s-title{font-size:15pt}
   .toast{display:none}
-  .sermon, .timebox, .dept, .verse-banner, .news, .ord li, .plan li,
+  .sermon, .timebox, .dept, .verse-banner, .ord li, .plan li,
   .rows li, .prays li, .goals li, .ride li, .mg-table tr, .cover-photo, .nodap-card,
   .acct, .go-link, .verse, .dept-wrap, .fold-body .rows, .mini-quote{
     break-inside:avoid; page-break-inside:avoid;
@@ -1714,7 +1680,6 @@ footer::before{
     </div>
     <nav class="nav" aria-label="주보 항목 이동">
       <a href="#worship">예배</a>
-      <a href="#news">교회소식</a>
       <a href="#calendar">일정·기도</a>
       <a href="#guide">안내</a>
     </nav>
@@ -1818,102 +1783,10 @@ footer::before{
       </div>
     </section>
 
-    <!-- Ⅱ 교회소식 -->
-    <section id="news" aria-labelledby="h-news">
-      <div class="sec-head">
-        <span class="folio" aria-hidden="true">Ⅱ</span>
-        <h2 id="h-news">교회소식</h2>
-        <span class="rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="card">
-        <ol class="news-list">
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title">예배 후에 그룹별로 나눔이 시작됩니다.</h3>
-            </div>
-            <div class="news-body">
-              <p class="rule-k">나눔 원칙</p>
-              <ul class="dots">
-                <li>4차원의 언어(하나님의 생각과 꿈, 믿음, 말)로 나누기</li>
-                <li>1인당 5분 넘지 않기</li>
-                <li>이야기를 나누는 사람의 말이 끝날 때까지 잘 경청하며 충고하지 않기</li>
-              </ul>
-              <p class="subnote">(오늘 청소 담당은 <strong class="hl">청년부</strong>입니다)</p>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title">12월 필독서입니다.</h3>
-            </div>
-            <div class="news-body">
-              <p><a class="booklink" href="https://aladin.kr/p/aRjp1">소속감 교회로 속하라<span class="arrow" aria-hidden="true">↗</span></a></p>
-              <p class="meta-line">바너버스 파이퍼, 생명의 말씀사</p>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title">부서별 나눔은 '오면 꽃집'에서 합니다.</h3>
-            </div>
-            <div class="news-body">
-              <ul class="dots">
-                <li>대관해 주시는 오면 꽃집 사장님께 감사 드립니다.</li>
-                <li>장년부 — 본관 3층</li>
-                <li>청년부 — 본관 2층</li>
-              </ul>
-              <p class="subnote">(장소 사용 후에 깨끗하게 정리해 주시면 감사하겠습니다)</p>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title"><span class="hl">어린이부서에서 청소년 부서로</span> 진급하는 최강(초6) 어린이를 축복합니다.</h3>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title">청소년 부서가 아동부 어린이들과 함께 페이스 페인팅과 풍선 공예 사역을 합니다(오후 1~2시)</h3>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title">송구영신 예배는 <span class="hl">12월 31일(목), 저녁 10시 30분부터</span> 시작됩니다.</h3>
-            </div>
-            <div class="news-body">
-              <ul class="dots">
-                <li>익일 새벽 12시 10분에 끝날 예정입니다.</li>
-              </ul>
-              <p class="subnote">(1월 1일 금요예배는 송구영신 예배로 대체됩니다)</p>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title"><span class="hl">다음 주일(1월 3일)은 27년도 첫번째</span> 주일 예배입니다.</h3>
-            </div>
-            <div class="news-body">
-              <p>내년에도 나를 향한 하나님의 계획들을 기대합시다.</p>
-            </div>
-          </li>
-          <li class="news">
-            <div class="news-head">
-              <span class="no" aria-hidden="true"></span>
-              <h3 class="news-title">오늘 라이드처치에 오신 분들을 환영합니다.</h3>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Ⅲ 일정 · 기도 -->
+    <!-- Ⅱ 일정 · 기도 -->
     <section id="calendar" aria-labelledby="h-calendar">
       <div class="sec-head">
-        <span class="folio" aria-hidden="true">Ⅲ</span>
+        <span class="folio" aria-hidden="true">Ⅱ</span>
         <h2 id="h-calendar">일정 · 기도</h2>
         <span class="rule" aria-hidden="true"></span>
       </div>
@@ -2019,10 +1892,10 @@ footer::before{
 
     </section>
 
-    <!-- Ⅳ 안내 -->
+    <!-- Ⅲ 안내 -->
     <section id="guide" aria-labelledby="h-guide">
       <div class="sec-head">
-        <span class="folio" aria-hidden="true">Ⅳ</span>
+        <span class="folio" aria-hidden="true">Ⅲ</span>
         <h2 id="h-guide">안내</h2>
         <span class="rule" aria-hidden="true"></span>
       </div>
