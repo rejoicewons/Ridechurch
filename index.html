@@ -468,15 +468,6 @@ section{scroll-margin-top:106px; padding-top:30px}
   letter-spacing:.01em;
   color:var(--navy);
 }
-.k-label{
-  margin:14px 0 2px;
-  font-family:var(--display);
-  font-weight:600;
-  font-size:.9rem;
-  letter-spacing:.02em;
-  color:var(--gold-ink);
-}
-.k-label:first-child{margin-top:0}
 
 /* ── 예배 ──────────────────────────────────── */
 .times{
@@ -939,66 +930,6 @@ section{scroll-margin-top:106px; padding-top:30px}
 }
 .fold-card .fold-body{padding:0 16px 13px}
 
-.mini-quote{
-  margin:0 0 4px;
-  padding:10px 12px;
-  border-left:2px solid var(--gold);
-  background:var(--gold-wash);
-  font-family:var(--display);
-  font-size:.9rem;
-  line-height:1.8;
-  color:var(--ink-soft);
-}
-/* Ⅱ 일정·기도 — 기도 카드 묶음 (동일 스타일 5개 박스) */
-.pray-stack{display:grid; gap:11px}
-.card + .pray-stack{margin-top:11px}
-.pray-card{
-  padding:12px 14px;
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:6px;
-  break-inside:avoid;
-  page-break-inside:avoid;
-}
-.pray-card .card-title{margin-bottom:6px}
-.pray-card .mini-quote{margin:0}
-.prays{list-style:none; margin:6px 0 0; padding:0; display:grid; gap:8px}
-.prays li{
-  position:relative;
-  padding:0 0 0 22px;
-  font-size:.86rem;
-  line-height:1.7;
-  color:var(--ink-soft);
-  break-inside:avoid;
-  page-break-inside:avoid;
-}
-.prays li .n{
-  position:absolute;
-  left:2px;
-  top:0;
-  font-family:var(--display);
-  font-weight:600;
-  font-size:.78rem;
-  color:var(--gold-ink);
-  line-height:1.7;
-}
-.flag-mn, .flag-at{
-  display:inline-block;
-  flex:0 0 auto;
-  width:20px;
-  height:13.33px;
-  border-radius:1.5px;
-  vertical-align:-2px;
-}
-.card-title .flag-mn{align-self:center}
-.p-text .flag-at{margin-right:6px}
-.p-name{margin:2px 0 0; font-family:var(--display); font-weight:600; font-size:.96rem; color:var(--navy)}
-.p-name .p-sub{font-family:var(--body); font-weight:400; font-size:.78rem; color:var(--muted)}
-.p-text{margin:2px 0 0; font-size:.84rem; line-height:1.75; color:var(--ink-soft)}
-.bday{margin:3px 0 0; font-size:.85rem; line-height:1.9; color:var(--ink-soft)}
-.bday span{color:var(--gold-ink); font-size:.78rem}
-.bday .nm{color:var(--ink); font-weight:500}
-
 /* ── 54호 송구영신예배: 마지막 행(라벨 없음) · 말씀 본문 준비 안내 ── */
 .ord li.ord-end{justify-content:flex-end}
 .verse-pending{
@@ -1289,23 +1220,21 @@ footer::before{
   main{display:block}
   section{padding-top:6mm; scroll-margin-top:0}
   .sec-head{margin-bottom:3mm; break-after:avoid; page-break-after:avoid}
-  h2, h3, h4, .card-title, .passage-h, .k-label, .dept-title,
+  h2, h3, h4, .card-title, .passage-h, .dept-title,
   .prep, .fold-btn, .dept-head, .month-h{
     break-after:avoid; page-break-after:avoid;
   }
   .card, .timebox, .sermon, .dept, .cover-photo, .fold{box-shadow:none !important}
   .card{padding:4mm 4.5mm 3.5mm}
-  .card + .card, .card + .fold, .fold + .card, .fold + .fold,
-  .card + .pray-stack{margin-top:3mm}
-  .pray-stack{gap:3mm}
+  .card + .card, .card + .fold, .fold + .card, .fold + .fold{margin-top:3mm}
   .times{gap:2.5mm; margin-bottom:3mm}
   .timebox{padding:2.5mm 1mm 2mm}
   .sermon{padding:5mm 5.5mm 4.5mm}
   .sermon .s-title{font-size:15pt}
   .toast{display:none}
   .sermon, .timebox, .dept, .ord li, .plan li,
-  .rows li, .prays li, .goals li, .ride li, .cover-photo,
-  .go-link, .verse, .dept-wrap, .fold-body .rows, .mini-quote{
+  .rows li, .goals li, .ride li, .cover-photo,
+  .go-link, .verse, .dept-wrap, .fold-body .rows{
     break-inside:avoid; page-break-inside:avoid;
   }
   .card, .verse-card{break-inside:auto}
@@ -1516,41 +1445,6 @@ footer::before{
           </div>
         </div>
       </div>
-
-      <div class="pray-stack">
-        <div class="pray-card">
-          <h3 class="card-title"><svg class="flag-mn" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="10" height="20" fill="#C4272F"/><rect x="10" width="10" height="20" fill="#015197"/><rect x="20" width="10" height="20" fill="#C4272F"/><g fill="#F9CF02"><path d="M5 1.1c1.12 1.12 1.72 1.94 1.72 3.02a1.72 1.72 0 0 1-3.44 0c0-1.08.6-1.9 1.72-3.02z"/><circle cx="5" cy="7.2" r="1.3"/><path d="M3.55 8.95a1.45 1.45 0 0 0 2.9 0 1.8 1.8 0 0 1-2.9 0z"/><rect x="3.1" y="10.9" width="3.8" height="1"/><path d="M3.2 12.35h3.6L5 14.3z"/><rect x="3.1" y="14.75" width="3.8" height="1"/><rect x="3.4" y="16.2" width="1.4" height="2"/><rect x="5.2" y="16.2" width="1.4" height="2"/></g><rect x=".35" y=".35" width="29.3" height="19.3" rx="1.4" fill="none" stroke="rgba(0,0,0,.18)" stroke-width=".7"/></svg><span>「몽골 예배」</span></h3>
-          <blockquote class="mini-quote">준비하는 손길 위해서, 필요한 사람들을 보내주시도록 기도해주세요.</blockquote>
-        </div>
-
-        <div class="pray-card">
-          <h4 class="k-label">기도제목</h4>
-          <ol class="prays">
-            <li><span class="n" aria-hidden="true">1</span>환우 분들을 위해서 기도해 주세요.</li>
-            <li><span class="n" aria-hidden="true">2</span>사업과 직장을 위해서 기도해 주세요.</li>
-            <li><span class="n" aria-hidden="true">3</span>라이드처치 파송 박상균 &amp; 김수영 선교사님을 위해서 기도해 주세요.</li>
-            <li><span class="n" aria-hidden="true">4</span>대한민국의 상황을 지켜주시고, 예배하는 민족 되도록 기도해 주세요.</li>
-          </ol>
-        </div>
-
-        <div class="pray-card">
-          <h4 class="k-label">군 지체를 위한 기도</h4>
-          <p class="p-name">최민우 <span class="p-sub">(28년 2월 3일 제대)</span></p>
-          <p class="p-text">건강한 군생활 되도록, 섬기는 '한사랑표범교회'를 위해 기도해주세요!</p>
-        </div>
-
-        <div class="pray-card">
-          <h4 class="k-label">라이드처치 파송 선교사</h4>
-          <p class="p-name">박상균, 김수영 선교사</p>
-          <p class="p-text"><svg class="flag-at" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="6.67" fill="#C8102E"/><rect y="6.67" width="30" height="6.66" fill="#FFFFFF"/><rect y="13.33" width="30" height="6.67" fill="#C8102E"/><rect x=".35" y=".35" width="29.3" height="19.3" rx="1.4" fill="none" stroke="rgba(0,0,0,.15)" stroke-width=".7"/></svg><span>오스트리아 비엔나</span></p>
-        </div>
-
-        <div class="pray-card">
-          <h4 class="k-label">12월 생일자 “축하합니다!”</h4>
-          <p class="bday"><span class="nm">최율</span><span>(12.1)</span>, <span class="nm">주승아</span><span>(12.4)</span>, <span class="nm">김영자</span><span>(12.20)</span>, <span class="nm">김서영</span><span>(12.20)</span>, <span class="nm">전대열</span><span>(12.24)</span>, <span class="nm">최영례</span><span>(12.29)</span></p>
-        </div>
-      </div>
-
     </section>
 
     <!-- Ⅲ 안내 -->
