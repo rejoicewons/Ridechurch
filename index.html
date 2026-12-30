@@ -10,7 +10,7 @@
 <meta name="description" content="2026년 12월 31일(목) · 제54호 라이드처치 송구영신예배 모바일 주보">
 <meta property="og:type" content="website">
 <meta property="og:title" content="라이드처치 주보 · 제54호 (2026. 12. 31.)">
-<meta property="og:description" content="Thanks 2026 Welcome 2027 · 2026 &amp; 2027 송구영신예배 | 예배순서 · 일정·기도 · 안내">
+<meta property="og:description" content="하나님 중심의 신앙 · 고전 2:9~10 | 2026 &amp; 2027 송구영신예배 · 예배순서 · 일정·기도 · 안내">
 <meta property="og:url" content="https://rejoicewons.github.io/Ridechurch/">
 <meta property="og:image" content="https://rejoicewons.github.io/Ridechurch/og-cover.jpg?v=261231">
 <meta property="og:image:width" content="1200">
@@ -535,6 +535,15 @@ section{scroll-margin-top:106px; padding-top:30px}
   letter-spacing:.01em;
   color:#FCF8EF;
 }
+.sermon .s-sub{
+  margin:-3px 0 7px;
+  font-family:var(--display);
+  font-weight:500;
+  font-size:.94rem;
+  line-height:1.5;
+  letter-spacing:.01em;
+  color:rgba(247,241,228,.82);
+}
 .sermon .who{margin:0; font-size:.83rem; color:rgba(247,241,228,.86)}
 .sermon .ref{
   margin-top:10px;
@@ -618,6 +627,15 @@ section{scroll-margin-top:106px; padding-top:30px}
   line-height:1.5;
   letter-spacing:.005em;
   color:var(--navy);
+}
+.ord-sermon-body .ord-sub{
+  display:block;
+  text-align:center;
+  margin-top:2px;
+  font-size:.8rem;
+  line-height:1.5;
+  letter-spacing:0;
+  color:var(--muted);
 }
 .ord-sermon-body .ord-ref{
   display:block;
@@ -931,21 +949,8 @@ section{scroll-margin-top:106px; padding-top:30px}
 }
 .fold-card .fold-body{padding:0 16px 13px}
 
-/* ── 54호 송구영신예배: 마지막 행(라벨 없음) · 말씀 본문 준비 안내 ── */
+/* ── 54호 송구영신예배: 마지막 행(라벨 없음) ── */
 .ord li.ord-end{justify-content:flex-end}
-.verse-pending{
-  margin:4px 0 0;
-  padding:18px 10px;
-  text-align:center;
-  font-family:var(--display);
-  font-size:.95rem;
-  line-height:1.7;
-  letter-spacing:.01em;
-  color:var(--muted);
-  border:1px dashed var(--line-strong);
-  border-radius:3px;
-  background:var(--card-2);
-}
 
 /* ── 안내 ──────────────────────────────────── */
 .ride{
@@ -1359,9 +1364,10 @@ footer::before{
 
       <div class="sermon">
         <span class="kicker">오늘의 설교</span>
-        <h3 class="s-title">(설교 제목 / 본문 구절)</h3>
+        <h3 class="s-title">하나님 중심의 신앙</h3>
+        <p class="s-sub">(새해는 보이고 들려야 한다)</p>
         <p class="who">오승현 담임목사</p>
-        <p class="ref">2026 &amp; 2027 송구영신예배</p>
+        <p class="ref">고전 2:9~10</p>
       </div>
 
       <div class="card">
@@ -1371,7 +1377,9 @@ footer::before{
           <li><span class="l">경배와 찬양</span><span class="d" aria-hidden="true"></span><span class="r"><span class="song">거룩하신 하나님</span><br><span class="song">주님 한분만으로 나는 만족해</span><br><span class="song">기뻐하며 경배하세</span><br><span class="song">예수 우리왕이여</span></span></li>
           <li class="ord-sermon"><span class="l">설교</span><span class="d" aria-hidden="true"></span><span class="r">오승현 담임목사</span>
             <div class="ord-sermon-body">
-              <span class="ord-title">(설교 제목 / 본문 구절)</span>
+              <span class="ord-title">“하나님 중심의 신앙”</span>
+              <span class="ord-sub">(새해는 보이고 들려야 한다)</span>
+              <span class="ord-ref">(고전 2:9~10)</span>
             </div>
           </li>
           <li><span class="l">기도</span><span class="d" aria-hidden="true"></span><span class="r"><span class="song">오소서 진리의 성령님</span><br><span class="song">주님 다시 오실 때까지</span></span></li>
@@ -1385,7 +1393,9 @@ footer::before{
 
       <div class="card verse-card">
         <h3 class="card-title">오늘의 말씀</h3>
-        <p class="verse-pending">설교 본문 전달 후 업데이트 예정</p>
+        <h3 class="passage-h">고린도전서 2장 9~10절</h3>
+        <p class="verse"><span class="vn" aria-hidden="true">9</span>기록된 바 하나님이 자기를 사랑하는 자들을 위하여 예비하신 모든 것은 눈으로 보지 못하고 귀로 듣지 못하고 사람의 마음으로 생각하지도 못하였다 함과 같으니라</p>
+        <p class="verse"><span class="vn" aria-hidden="true">10</span>오직 하나님이 성령으로 이것을 우리에게 보이셨으니 성령은 모든 것 곧 하나님의 깊은 것까지도 통달하시느니라</p>
       </div>
     </section>
 
